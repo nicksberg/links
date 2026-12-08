@@ -76,9 +76,9 @@ h1{font:700 28px/1.15 Unbounded,sans-serif;margin:0 0 8px;letter-spacing:-.02em;
 .status::before{content:"";width:8px;height:8px;border-radius:50%;background:#2DB964;animation:pulseGlow 2s ease-in-out infinite}
 .socials{display:flex;justify-content:center;gap:12px;margin-top:24px;flex-wrap:wrap;animation:fadeUp .6s var(--ease) .35s both}
 .socials a{display:flex;align-items:center;gap:8px;padding:0 20px;height:46px;border-radius:40px;border:1.5px solid var(--ink);font:700 13px Unbounded,sans-serif;transition:all .3s var(--ease);transform-style:preserve-3d}
-.socials a svg{width:18px;height:18px;flex-shrink:0;transition:transform .4s var(--ease)}
+.socials a svg,.socials a i{width:18px;height:18px;font-size:18px;flex-shrink:0;transition:transform .4s var(--ease)}
 .socials a:hover{background:var(--ink);color:var(--bg);transform:translateY(-4px) rotateX(8deg) scale(1.04);box-shadow:0 12px 28px rgba(19,32,28,.18)}
-.socials a:hover svg{animation:iconBounce .6s var(--ease)}
+.socials a:hover svg,.socials a:hover i{animation:iconBounce .6s var(--ease)}
 
 .links{display:grid;gap:14px;animation:fadeUp .7s var(--ease) .2s both}
 .link{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:15px 18px;min-height:72px;box-shadow:var(--shadow);transition:all .35s var(--ease);transform-style:preserve-3d;position:relative;overflow:hidden;cursor:pointer}
@@ -206,7 +206,7 @@ body > *:not(.bg3d){position:relative;z-index:1}
         TikTok
       </a>
       <a href="https://www.youtube.com/@nicksberg_gg" aria-label="YouTube" class="social-link" data-href="https://www.youtube.com/@nicksberg_gg">
-        <i class="fab fa-youtube"></i>
+        <i class="fab fa-youtube" style="font-size:20px"></i>
         YouTube
       </a>
     </nav>
